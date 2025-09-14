@@ -1,0 +1,701 @@
+/* Body */
+body {
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 111, 0);
+}
+/* Edição do cabeçalho: borda e espressura */
+header {
+    box-sizing: border-box;
+    font-weight: 200;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+/* Essa edição na "ul": Retirar linhas de link, fontes, negrito, respectivamente */
+ul {
+    display: flex;   
+    justify-content:space-around;
+    list-style-type:none;
+    padding: 30px;
+    margin-bottom: 50px;
+    align-items: center;
+    font-weight: bold;
+}
+/* Para esconder o menu de navegação da responsividade: (display: none) esconde, borda, borda arredondada, espaçamento interno, respectivamente */
+#nav {
+    display: none; 
+}
+/* Edição do menu de navegação do desktop: Cor de fundo, espaçamento, fonte, animação em transição (brilho) (Respectivamente) */
+nav.menu {
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+    padding: 0;
+}
+nav.menu a {
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: color 1s ease, transform 0.2s ease;
+}
+.pnav {
+    display: none;
+}
+#navanimation:hover {
+    color: rgb(255, 111, 0);
+    transform: scale(1.5);
+    border: 3px solid white;
+    border-radius: 5px;
+    padding: 8px;
+    transition: border 0.6s ease, color 0s ease;   
+}
+/* Edição do paragrafo acima do meu nav */
+#paragrafomenunav {
+    text-align:center;
+    font-size: 18px;
+    color: white;
+    margin: 15px 0;
+} 
+/* Essa edição no "a": tipo da fonte, cor, tamanho da fonte, respectivaente*/
+a {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+    transition: font-size 0.5s ease, color 0.5s, transform 0.5s ease;
+}
+/* Edição do título "h1": Fonte do título principal, alinhamento, tamanho e cor (respectivamente) */
+/* Edição do menu de navegação do desktop: Cor de fundo, espaçamento, fonte, animação em transição (brilho) (Respectivamente) */
+h1 {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 65px;
+    color: rgb(255, 111, 0);
+    margin: 20px 0 40px 0;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 0px #000000;
+}
+h1:hover {
+    text-shadow: 0 0 10px #000000, 0 0 20px #ff880048, 0 0 30px #ff880048;
+}
+/* Edição dos subtítulos "h2": Alinhamento, tamanho da fonte, animação */
+h2 {
+    text-align: center;  
+    font-size: 30px;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 0px #000000;
+}
+h2:hover {
+    text-shadow: 0 0 10px #000000, 0 0 20px #ff880048, 0 0 30px #ff880048;
+}
+/* Edição dos paragráfos "p": Alinhamento, cor, espaços, tamanho da fonte e espaçamento interno (respectivamente) */
+p {
+    text-align: center;
+    color: white;
+    padding: 2px;
+    font-size: 20px;
+    padding: none;
+}
+/* Edição das imagens "Do sobre nós": tamanho, borda arredondada e o espaço entre elas, margem, respectivamente */
+/* Nas imagens foram adicionadas uma animação para dar enfoque na imagens em que o ponteiro do mouse passar por cima */
+img {
+    width: 22rem;
+    border-radius: 5%;
+    margin: 50px 72px 50px 72px;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    cursor: pointer;
+}
+img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}    
+/* Edição do formulário "form": bordas arredondadas, alinhamento, respectivamente */
+input, select, button, fieldset {
+    border-radius: 5px;
+    text-align: center;
+}
+/* Edição da tabela do "Plano semanal de treino" */
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: black;
+    color: rgb(255, 111, 0);
+    font-size: 17px;
+    border: 3px solid white;
+    border-radius: 8px solid white;
+    overflow: hidden;
+    font-weight: bold;
+}
+/* Cabeçalho da tabela */
+table thead {
+    background-color: rgb(255, 111, 0);
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    border: 2px solid white;
+}
+/* Células da tabela */
+table th, table td {
+    padding: 12px;
+    text-align: center;
+    border: 2px solid white;
+    transition: font-size 0.5s ease, font-size 0.5s ease;
+}
+/* Hover: destaque ao passar o mouse */
+table tbody tr:hover {
+    background-color: rgb(248, 210, 185);
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 19px;
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+/* Edição da caixa de menssagem "textarea": bordas arredondada, alinahemnto no centro, cor de fundo, cor da fonte, cor da borda (respectivamente) */
+textarea {
+    border-radius: 5px;
+    text-align: center;  
+    background-color: rgb(189, 95, 0);
+    color: black;
+    border-color: black;
+}
+.caixaperguntas {
+    border: 2px solid rgb(255, 111, 0);
+    border-radius: 5px;
+} 
+/* Edição da menssagem de dentro da caixa "placeholder": cor da fonte, negrito e tamanho da fonte (respectivamente) */
+::placeholder {
+    color: black;
+    font-weight: bold;
+    font-size: 15px;
+}
+ /* Edição da rolagem automática do nav "scroll-behavior": velocidade */
+:target {
+    scroll-margin-top: 15px;
+}
+/* Edição dos botões do formulário "button": bordas arredondadas, alinhamento no centro, cor da fonte, cor de fundo, negrito, cor da borda (respectivamente) */
+button {
+    border-radius: 5px;
+    text-align: center;
+    color: black;
+    background-color: rgb(189, 95, 0);
+    font-weight: bold;  
+    border-color: black;
+} 
+/* Edição da mensagem de cima do formulário "legend": tamanho da fonte */
+legend {
+    text-size-adjust: 50px;
+}
+/* Edição da imagem da rede social "insta": tamanho da imagem */
+#insta {
+    width: 7rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+#insta:hover {
+    transform: scale(1.3);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+/* Edição da imagem da rede social "zap": tamanho da imagem */
+#zap {
+    width: 7rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+#zap:hover {
+    transform: scale(1.3);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+/* Edição da imagem da rede social "discord": tamanho da imagem */
+#discord {
+    width: 7rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+#discord:hover {
+    transform: scale(1.3);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+/* edição da imagem "mentalidade poster": tamanho da imagem, bordas arredondadas, respectivamente */
+#mentalidadeposter {
+    width: 65rem;
+    border-radius: 10px;
+}
+.center{
+    text-align: center;
+}
+/* edição da imagem "treino poster": tamanho, bordas arredonddadas, respectivamente */
+#treinoposter {
+    width: 65rem;
+    border-radius: 10px;  
+}
+/* Edição da imagem "Nutrição": Tamanho, bordas arredondadas, respectivamente */
+#nutricaoposter {
+    width: 65rem;
+    border-radius: 10px;  
+}
+#ebook {
+    font-size: 15px;
+}
+/* Edição da transição de cor no menu de navegação "hover" */
+nav a:hover {
+    color: rgb(255, 111, 0);
+}
+/* Edição na linha ordenada "ol": alinhamento na horizontal, espaçamento, margem do botão, alinahemnto na vertical, font em negrito, respectivamente  */
+ol {
+    display: flex;
+    justify-content:space-around;
+    list-style-type:none;
+    padding: 30px;
+    margin-bottom: 50px;
+    align-items: center;
+    font-weight: bold;
+}
+#ebookposter {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+#ebookposter:hover {
+    transform: scale(1.2);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+#ebookinfo {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+#ebookinfo:hover {
+    transform: scale(1.2);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsividade: Para aparelhos com tela até 670px */
+/* Media Queries: Permite que o site se adpte a diferentes tamanhos de tela e tipos de midias */
+@media screen and (max-width: 720px) {
+/* Classes gerais: Configuração geral para o site */
+/* Configs: Tamanho ocupando toda a tela, tamanho máximo, margem nula, espaçamento, modificação da altura e largura auto */
+.container {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.flex {
+    flex-direction: column;
+}
+/* Esconder o menu de navegação de desktop: Para aprecer apenas o adaptado para o mobile */
+.menu {
+    display: none;
+}
+#nav{
+    display: flex;
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    margin: 2px 15px 10px 15px;
+    border: white;
+    border-radius: 5px;
+}
+#navanimation {
+    border: 3px solid;
+    border-color: rgb(255, 111, 0);;
+    border-radius: 5px;
+    padding: 5px;
+}
+.pnav {
+    display: block;
+    text-align: center;
+    color: white;
+    padding: 2px;
+    font-size: 12px;
+    font-weight: bold;
+    margin: 70px 0 0 0;
+    padding: none;
+}
+/* Cabeçalho */
+/* As configs de texto, possuem as mesmas tags de edição que as do desktop, foram apenas editados para se encaixar e ficarem responsivos */
+/* Título principal */
+h1 {
+    text-align: center;
+    font-size: 45px;
+    margin: 25px 0 10px 0;     
+}
+/* Subtítulos */
+h2 {
+    text-align: center; 
+    font-size: 20px;
+}
+#subtítulosn {
+    padding-top: 0;
+    margin: 5px 0 0 0;
+}
+/* Paragráfos */
+p {
+    font-size: 17px;
+    text-align: center;
+    margin: 5px 0 0 0;
+}
+/* Corpo do site */
+body {
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+/* Animação do carrossel de imagem: necessário para a melhor vizualização das imagens no mobile */
+/* Todas as seções possuem as mesmas configs: Tamanho, posição, tipo de display, (Overflow:Auto) para mostrara barra de rolagem somente quando necessario, tipo de rolagem  */
+/* Continuando: Magens automatica para esquerda e direita, bordas arredondadas. Todas as açterações estão padronizadas */
+/* Seção sobre nós */
+.sobrenos {
+    width: 100%;
+    position: relative;
+    display: flex;
+    overflow: hidden;
+    scroll-snap-type: x mandatory;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 0;
+    object-fit: cover;       
+}
+    .sobrenos img {
+    width: 100%;
+    height: 100%;
+    position: sticky;
+    left: 0;
+    flex-shrink: 0;
+    object-fit: cover;
+    scroll-behavior: smooth;
+    margin-left: auto;
+    margin-right: auto;
+    animation: 90s infinite slide linear;
+    border-radius: 0;
+    margin-top: 30px;
+    margin-bottom: 25px;
+}
+/* Cria uma animação em slide, movendo o elemeno no eixo X (Horizontal) */
+@keyframes slide {
+    from { 
+    transform: translateX(0) 
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}
+/* Seção da mentalidade */
+.mentalidadeposter{
+    width: 100%;
+    position: relative;
+    display: flex;
+    overflow: hidden;
+    scroll-snap-type: x mandatory;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 0;
+    object-fit: cover;
+}
+.mentalidadeposter img {
+    width: 100%;
+    height: 100%;
+    position: sticky;
+    left: 0;
+    flex-shrink: 0;
+    object-fit: cover;
+    scroll-behavior: smooth;
+    margin-left: auto;
+    margin-right: auto;
+    animation: 90s infinite slide linear;
+    border-radius: 0;
+    margin-top: 30px;
+    margin-bottom: 25px;
+}
+@keyframes slide {
+    from { 
+    transform: translateX(0) 
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}
+/* Seção do treine inteligente */
+.treineposter {
+    width: 100%;
+    position: relative;
+    display: flex;
+    overflow: hidden;
+    scroll-snap-type: x mandatory;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 0;
+    object-fit: cover;
+}
+.treineposter img {
+    width: 100%;
+    height: 100%;
+    position: sticky;
+    left: 0;
+    flex-shrink: 0;
+    object-fit: cover;
+    scroll-behavior: smooth;
+    margin-left: auto;
+    margin-right: auto;
+    animation: 90s infinite slide linear;
+    border-radius: 0;
+    margin-top: 30px;
+    margin-bottom: 25px;
+}
+
+@keyframes slide {
+    from { 
+    transform: translateX(0) 
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}
+/* Corpo do site para mobile */
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+/* Seção das técnicas */
+.tecposter {
+    width: 100%;
+    position: relative;
+    display: flex;
+    overflow: hidden;
+    scroll-snap-type: x mandatory;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 0;
+    object-fit: cover;      
+}
+.tecposter img {
+    width: 100%;
+    height: 100%;
+    position: sticky;
+    left: 0;
+    flex-shrink: 0;
+    object-fit: cover;
+    scroll-behavior: smooth;
+    margin-left: auto;
+    margin-right: auto;
+    animation: 90s infinite slide linear;
+    border-radius: 0;
+    margin-top: 30px;
+    margin-bottom: 25px;
+}
+@keyframes slide {
+    from { 
+    transform: translateX(0) 
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}
+/* Corpo do site */
+.body {
+        margin: 0;
+        padding: 0;
+}
+/* Seção da nutrição */
+.nutriposter {
+    width: 100%;
+    position: relative;
+    display: flex;
+    overflow: hidden;
+    scroll-snap-type: x mandatory;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 0;
+    object-fit: cover;
+}
+.nutriposter img {
+    width: 100%;
+    height: 100%;
+    position: sticky;
+    left: 0;
+    flex-shrink: 0;
+    object-fit: cover;
+    scroll-behavior: smooth;
+    margin-left: auto;
+    margin-right: auto;
+    animation: 90s infinite slide linear;
+    border-radius: 0;
+    margin-top: 30px;
+    margin-bottom: 25px;
+}
+@keyframes slide {
+    from { 
+    transform: translateX(0) 
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}
+/* Corpo do site */
+body {
+    margin: 0;
+    padding: 0;
+}
+/* Seção das lesões */
+.lesposter {
+    width: 100%;
+    position: relative;
+    display: flex;
+    overflow: hidden;
+    scroll-snap-type: x mandatory;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 0;
+    object-fit: cover;       
+}
+.lesposter img {
+    width: 100%;
+    height: 100%;
+    position: sticky;
+    left: 0;
+    flex-shrink: 0;
+    object-fit: cover;
+    scroll-behavior: smooth;
+    margin-left: auto;
+    margin-right: auto;
+    animation: 90s infinite slide linear;
+    border-radius: 0;
+    margin-top: 30px;
+    margin-bottom: 25px;
+}
+@keyframes slide {
+    from { 
+    transform: translateX(0) 
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}
+/* Seção das redes sociais/Contatos */
+.redessociais { 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+}
+/* Formulário de feedback */
+textarea {
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+.caixaperguntas {
+    border: 2px solid rgb(255, 111, 0);
+    border-radius: 5px;
+}
+ /* Reponsividade das imagens das redes sociais/Contatos */
+#insta {
+    width: 60%;
+    margin: 15px 10px 20px 15px;
+    overflow-x: hidden;
+}
+#zap {
+    width: 60%;
+    margin: 15px 10px 20px 15px;
+    overflow-x: hidden;
+}
+#discord {
+    width: 60%;
+    margin: 15px 10px 20px 15px; 
+    overflow-x: hidden;
+}
+/* Botões do formulário */
+#botao {
+    width: 5rem;
+}
+/* Posters da apresentação do ebook */
+#ebookposter {
+    margin: 25px 0 0px 0;
+    width: 75%;
+    overflow-x: hidden;
+}
+#ebookinfo {
+    margin: 0px 0 25px 0;
+    width: 75%;
+    overflow-x: hidden;
+}
+/* Rodapé: O footer */
+.rodape {
+    font-size: 14px;
+}
+/* Informações escritas dos posters de apresentação do ebook */
+.ebookmark {
+    text-align: justify;
+    margin: 10px 10px 10px 10px;
+}
+.ebooktext {
+    text-align: justify;
+    margin: 10px 10px 10px 10px;
+}
+/* Seção da nutrição */
+.nutritext {
+    margin: 10px 0 10px 0;
+}
+/* Tabela com cabeçalho para mobile */
+table {
+    width: 100%;
+    font-size: 14px;
+}
+table th, table td {
+    padding: 8px;
+}
+/* Outra edição para a tabela */
+#paragrafomenunav {
+    margin-top: 50px;
+    font-size: 17px;
+}
+table tbody tr:hover {
+    background-color: rgb(248, 210, 185);
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 11px;
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+table thead {
+    background-color: rgb(255, 111, 0);
+    color: white;
+    font-weight: bold;
+    font-size: 12px;
+    border: 2px solid white;
+}
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: black;
+    color: rgb(255, 111, 0);
+    font-size: 11px;
+    border: 3px solid white;
+    border-radius: 8px solid white;
+    overflow: hidden;
+    font-weight: bold;
+}
+/* Edição extar para os posters: usando o ponteiro do mouse (pointer) */
+#ebookposter {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+#ebookposter:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+#ebookinfo {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+#ebookinfo:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+}
+
